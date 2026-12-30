@@ -1,0 +1,68 @@
+[
+    {
+        "name": "Lemon",
+        "category": "Produce",
+        "price": 0.25,
+        "in_stock": true
+    },
+    {
+        "name": "Lime",
+        "category": "Produce",
+        "price": 0.5,
+        "in_stock": false
+    },
+    {
+        "name": "Orange",
+        "category": "Produce",
+        "price": 1.0,
+        "in_stock": true
+    },
+    {
+        "name": "Milk",
+        "category": "Dairy",
+        "price": 5.0,
+        "in_stock": true
+    },
+    {
+        "name": "Salmon",
+        "category": "Seafood",
+        "price": 12.0,
+        "in_stock": true
+    },
+    {
+        "name": "Chicken",
+        "category": "Meat",
+        "price": 8.0,
+        "in_stock": false
+    },
+    {
+        "name": "Beef",
+        "category": "Meat",
+        "price": 8.0,
+        "in_stock": true
+    },
+    {
+        "name": "Shrimp",
+        "category": "Seafood",
+        "price": 6.0,
+        "in_stock": false
+    },
+        {
+        "name":"",
+        "category": "Seafood",
+        "price": 6.0,
+        "in_stock": false
+    },
+        {
+        "name":"Pepsi",
+        "category": "Beverages",
+        "price": -3.0,
+        "in_stock": false
+    },
+        {
+        "name":"Corn",
+        "category": "Produce",
+        "price": 0.33,
+        "in_stock": "palse"
+    }
+]

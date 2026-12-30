@@ -1,0 +1,22 @@
+1. When would you use a set instead of a list?
+
+You use a set when you need to store unique values, because sets remove duplicates. Also useful for membership testing, when you want to check if an item already exists in a collection.
+For example when I'm making a list and i only need one of each item and the order doesn't matter.
+I'd use a list when duplicate values matter and so does the order, for example when I need to access elements by their index.
+
+2. What is the difference between a tuple and a list?
+
+The difference between a tuple and a list is that a tuple is immutable, meaning its elements cannot be changed once it's created.
+Whereas a list is mutable, meaning elements can be added, removed, or modified.
+Tuples generally use less memory than lists because lists allocate extra space for resizing.
+Tuples can also be used as dictionary keys as long as all their elements are hashable.
+Lists cannot be used as dictionary keys because they're mutable and unhashable.
+Syntax wise a tuple uses parentheses () and a list uses [] brackets.
+
+3. What does a dictionary key need to be?
+
+A dictionary key needs to be hashable. That means that Python can generate a hash value which helps it store and retrieve the key and its value.
+Strings, floats, integers, and tuples (if all elements are hashable) can be used as dictionary keys, but sets, lists and dictionaries cannot.
+
+4. What is the difference between `==` and `is`?
+== checks if two objects have the same value and is checks if they are the same object in memory. So for example if a = [1, 2] and b = [1, 2] and you did a == b that'd be true but if you did a is b that be False.
