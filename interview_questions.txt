@@ -15,8 +15,30 @@ Syntax wise a tuple uses parentheses () and a list uses [] brackets.
 
 3. What does a dictionary key need to be?
 
-A dictionary key needs to be hashable. That means that Python can generate a hash value which helps it store and retrieve the key and its value.
-Strings, floats, integers, and tuples (if all elements are hashable) can be used as dictionary keys, but sets, lists and dictionaries cannot.
+A dictionary key needs to be hashable. That means that Python can generate a hash value which helps it store and retrieve the key
+and its value. Strings, floats, integers, and tuples (if all elements are hashable) can be used as dictionary keys, but sets,
+lists and dictionaries cannot.
 
 4. What is the difference between `==` and `is`?
-== checks if two objects have the same value and is checks if they are the same object in memory. So for example if a = [1, 2] and b = [1, 2] and you did a == b that'd be true but if you did a is b that be False.
+== checks if two objects have the same value and is checks if they are the same object in memory. So for example if a = [1, 2]
+and b = [1, 2] and you did a == b that'd be true but if you did a is b that be False.
+
+5.What is the difference between `return` and `print`?
+The difference between `return` and `print()` is that `return` sends a value back from a function so it can be reused elsewhere
+in the code if needed. `print()` simply displays something in the console and doesn't give you a reusable value. When calling a
+ function that uses `return`, you have to wrap the function call in `print()` if you want to see the returned value in the console.
+
+6.What happens when an exception is not handled?
+If an exception isn't handled, the program will stop executing at the point where the error occurs. This can cause the program to
+ crash, and any code that comes after the unhandled exception won't run.
+
+7.Why should a function do one clear job?
+A function should do one clear job so that it can be easily reused throughout the code. This makes the overall code cleaner, more
+organized, and easier to maintain. If a function tries to do too many things, it becomes harder to reuse and can make the code
+unnecessarily complicated and messy. Also, functions with one job are much easier to test and debug.
+
+8.What is the difference between JSON and a Python dictionary?
+JSON is a data format used to store and exchange data, while a Python dictionary is a data structure used within Python to store
+key-value pairs. JSON has its own syntax rules, such as double quotes around keys and strings and lowercase `true` and `false` for
+booleans. Python dictionaries follow Python syntax and can be used directly without importing anything. Python's built-in `json` module
+allows us to convert JSON data into Python objects, such as dictionaries and lists.
