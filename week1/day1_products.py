@@ -12,30 +12,30 @@ Deliverable: Working script that manipulates product records using lists, dictio
 conditions.
 """
 products_list = [
-    {"name" : "Lemon", "category" : "Produce", "price" : 0.75, "in_stock" : True},
-    {"name" : "Lime", "category" : "Produce", "price" : 0.50,"in_stock" : False},
-    {"name" : "Orange", "category" : "Produce", "price" : 1.00, "in_stock" : True},
-    {"name" : "Microwave", "category" : "Electronics", "price" : 75.00, "in_stock" : True},
-    {"name" : "Milk", "category" : "Dairy", "price" : 5.00, "in_stock" : True},
-    {"name" : "Salmon", "category" : "Seafood", "price" : 12.00, "in_stock" : True},
-    {"name" : "Chicken", "category" : "Meat", "price" : 8.00, "in_stock" : False},
-    {"name" : "Beef", "category" : "Meat", "price" : 8.00,"in_stock" : True}
+    {"name": "Lemon", "category": "Produce", "price": 0.75, "in_stock": True},
+    {"name": "Lime", "category": "Produce", "price": 0.50, "in_stock": False},
+    {"name": "Orange", "category": "Produce", "price": 1.00, "in_stock": True},
+    {"name": "Microwave", "category": "Electronics", "price": 75.00, "in_stock": True},
+    {"name": "Milk", "category": "Dairy", "price": 5.00, "in_stock": True},
+    {"name": "Salmon", "category": "Seafood", "price": 12.00, "in_stock": True},
+    {"name": "Chicken", "category": "Meat", "price": 8.00, "in_stock": False},
+    {"name": "Beef", "category": "Meat", "price": 8.00, "in_stock": True}
 ]
-#Print all product names
+# Print all product names
 for product in products_list:
     print(product["name"])
 
-#Print products under $50
+# Print products under $50
 for product in products_list:
     if product["price"] < 50:
         print(f'This product is less than $50: {product["name"]}')
 
-#Print only in-stock products
+# Print only in-stock products
 for product in products_list:
     if product["in_stock"]:
         print(f'This product is in stock: {product["name"]}')
 
-#Calculate the number of products in each category.
+# Calculate the number of products in each category.
 produce = 0
 electronics = 0
 dairy = 0
@@ -52,18 +52,19 @@ for product in products_list:
         dairy += 1
     elif product["category"] == "Seafood":
         seafood += 1
-print(f'There are {produce} item/s in the produce category, {electronics} item/s in the electronics category, {meat} item/s in the meat category, and {seafood} item/s in the seafood category.')
+print(
+    f'There are {produce} item/s in the produce category, {electronics} item/s in the electronics category, {meat} item/s in the meat category, and {seafood} item/s in the seafood category.')
 
-#Add one product, update one price, remove one product, and confirm the final list.
-products_list.append({"name" : "Shrimp", "category" : "Seafood", "price" : 6.00,"in_stock" : False})
+# Add one product, update one price, remove one product, and confirm the final list.
+products_list.append({"name": "Shrimp", "category": "Seafood", "price": 6.00, "in_stock": False})
 products_list[0]["price"] = 0.25
 del products_list[3]
 print(products_list)
 
-#6. Use a set to print unique categories
-#create an empty set
+# 6. Use a set to print unique categories
+# create an empty set
 unique_categories = set()
-#loop through categories
+# loop through categories
 for product in products_list:
     unique_categories.add(product["category"])
 print(unique_categories)
