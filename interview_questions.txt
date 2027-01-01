@@ -42,3 +42,35 @@ JSON is a data format used to store and exchange data, while a Python dictionary
 key-value pairs. JSON has its own syntax rules, such as double quotes around keys and strings and lowercase `true` and `false` for
 booleans. Python dictionaries follow Python syntax and can be used directly without importing anything. Python's built-in `json` module
 allows us to convert JSON data into Python objects, such as dictionaries and lists.
+
+9.What is the purpose of `self`?
+
+Self refers to the specific instance a method is being called on. It lets the method read and change that object's own attributes.
+10.What is the difference between a class and an instance?
+
+A class is a blueprint that defines attibutes and behavior. An instance is a specific object built from it. One car class can create a yellow
+car and blue car, each with its own data.
+
+11.What is an import, and why split code into modules?
+
+An import makes code from another module available in the current file. Splitting code into modules gives each one responsibility, which makes it
+easier to reuse, test, debug and maintain.
+
+
+12.When might composition be preferable to inheritance?
+
+When the relationship is "has-a" instead of "is-a" for example a basket has a product but it isnt a type of product. So I'd store the product inside the basket rather than inherit from product.
+
+13.What problem does a virtual environment solve?
+
+A virtual environment keeps a project's Python packages and dependencies separate from other projects. This prevents version conflicts and allows each project to have the specific packages it needs.
+
+14.What is the difference between `git add` and `git commit`?
+git add selects the changes I want to include, and git commit records those changes in my local repository.
+
+15.What is a merge conflict?
+
+A merge conflict happens when Git cannot automatically combine changes from different branches, usually because the same part of a file was changed differently. I have to manually resolve the conflict before completing the merge.
+
+16.Why should `.env` be excluded from Git?
+A .env file can contain sensitive information, such as passwords, API keys, and secret credentials. It should be excluded from Git so those secrets aren't accidentally exposed when code is shared or pushed to a remote repository.
