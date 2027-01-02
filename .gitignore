@@ -150,9 +150,9 @@ activemq-data/
 *.sage.py
 
 # Environments
-.env
+.env.example
 .envrc
-.venv
+.venv/
 env/
 venv/
 ENV/
@@ -223,3 +223,6 @@ __marimo__/
 .streamlit/secrets.toml
 
 .idea/
+
+*.sqlite3
+*.db

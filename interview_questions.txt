@@ -74,3 +74,19 @@ A merge conflict happens when Git cannot automatically combine changes from diff
 
 16.Why should `.env` be excluded from Git?
 A .env file can contain sensitive information, such as passwords, API keys, and secret credentials. It should be excluded from Git so those secrets aren't accidentally exposed when code is shared or pushed to a remote repository.
+
+17. What is a primary key?
+
+A primary key is a column that uniquely identifies each record in a table. Each record has its own unique ID, and a primary key cannot be NULL or duplicated.
+
+18. Why use NOT NULL and DEFAULT constraints?
+
+NOT NULL ensures that a column must have a value and cannot be left empty. DEFAULT automatically assigns a value if one isn't provided when inserting a record. For example, a product's stock status could default to TRUE.
+
+19. What is the difference between WHERE and ORDER BY?
+
+WHERE filters records based on a specified condition, while ORDER BY sorts the results based on a particular column. For example, you can use WHERE to find products under $100 and ORDER BY to sort them from highest to lowest price.
+
+20. Why is NUMERIC preferable to floating point for prices?
+
+NUMERIC is preferable because it stores decimal values with exact precision, whereas floating-point types can introduce small rounding errors. This is especially important when working with financial data, where accurate calculations matter.
